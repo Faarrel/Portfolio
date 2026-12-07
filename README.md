@@ -1,4 +1,4 @@
-# Faarrel: Personal Portfolio
+# Faarrel: Personal Portfolio Website
 
 The personal website and work archive of Faarrel, featuring 2D character puppet animation, Discord server infrastructure, and web applications.
 
